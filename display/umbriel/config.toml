@@ -40,7 +40,7 @@ honor_restored_maximize = false                 # Honor restored maximized state
 enabled = true                                # False removes the output but preserves its state
 mode = "1920x1080@144"                        # WIDTHxHEIGHT or WIDTHxHEIGHT@HZ
 position = [0, 0]                             # Logical top-left; omit for automatic placement
-workspaces = ["CHAT", "WEB", "WORK"]                                # Omit for dynamic workspaces
+workspaces = ["CHAT", "WEB", "WORK", "MUSIC"]                                # Omit for dynamic workspaces
 
 [output.HDMI-A-1]
 workspaces = ["TERM"]
@@ -158,6 +158,7 @@ follows_mouse = "off" # Focus the pointer target after pointer motion
 "Mod+2" = "workspace-switch CHAT"
 "Mod+3" = "workspace-switch WEB"
 "Mod+4" = "workspace-switch WORK"
+"Mod+5" = "workspace-switch MUSIC"
 
 # These useful bindings are built in already. They stay commented here so an
 # included keybind file can override them without this main file winning again.
