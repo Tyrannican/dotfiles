@@ -118,7 +118,6 @@ track_layout = "global"                         # global, or window for per-surf
 
 [input.mouse]
 sensitivity = 0.0                               # Pointer speed, -1.0 to 1.0
-scroll_wheel_step = 60                          # Logical pixels per layout-scroll action, 1-1000
 
 [input.cursor]
 theme = ""                                      # Empty uses environment or default Xcursor theme
