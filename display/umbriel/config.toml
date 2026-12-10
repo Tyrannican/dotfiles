@@ -153,7 +153,7 @@ follows_mouse = "off" # Focus the pointer target after pointer motion
 # Overview
 "Mod+O" = { action = "overview-toggle", repeat = false }
 
-"Mod+1" = "workspace-switch TERM --output HDMI-A-1"
+"Mod+1" = "workspace-switch TERM"
 "Mod+2" = "workspace-switch CHAT"
 "Mod+3" = "workspace-switch WEB"
 "Mod+4" = "workspace-switch WORK"
